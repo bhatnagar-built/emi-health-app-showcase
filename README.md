@@ -18,7 +18,7 @@ A privacy-first personal finance and EMI planning application designed to help p
 [![Framework](https://img.shields.io/badge/Framework-Flutter%20%7C%20Dart-02569B?style=flat-square&logo=flutter&logoColor=white)](https://github.com/bhatnagar-built/emi-health-app-showcase)
 [![Architecture](https://img.shields.io/badge/Architecture-100%25%20Offline%20%2F%20Local--First-2E7D32?style=flat-square)](https://github.com/bhatnagar-built/emi-health-app-showcase)
 [![Security](https://img.shields.io/badge/Security-Encrypted%20at%20Rest-orange?style=flat-square)](https://github.com/bhatnagar-built/emi-health-app-showcase)
-[![Status](https://img.shields.io/badge/Status-Beta%20%2F%20Release%20Candidate-informational?style=flat-square)](https://github.com/bhatnagar-built/emi-health-app-showcase)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Live%20Now-01875F?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN)
 
 </div>
 
@@ -26,7 +26,7 @@ A privacy-first personal finance and EMI planning application designed to help p
 
 | Category | Platforms | Current Status | Privacy Philosophy |
 | :--- | :--- | :--- | :--- |
-| **Personal Finance & Debt Diagnostics** | **Android & iOS** (Cross-Platform) | **Beta / Release Candidate** | **100% Offline, Local-First, Zero Telemetry** |
+| **Personal Finance & Debt Diagnostics** | **Android & iOS** (Cross-Platform) | **Live on Google Play & Web** | **100% Offline, Local-First, Zero Telemetry** |
 
 ---
 
@@ -183,9 +183,10 @@ flowchart TD
 
 ---
 
-## 🚧 Status
+## 🚀 Status
 
-- **Stage**: **Beta / Release Candidate**
+- **Stage**: **Live on Google Play & Web**
+- **Google Play**: [Download EMI Health on Google Play](https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN)
 - **Mobile Engine**: 100% of core calculations, amortization algorithms, encrypted storage persistence, and stress simulations verified.
 - **Testing**: End-to-end user flows, financial calculations, and secure migration protocols validated through automated test suites.
 
@@ -203,6 +204,7 @@ flowchart TD
 
 ## 🔗 Official Links & Resources
 
+- **📱 Google Play Store**: [https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN](https://play.google.com/store/apps/details?id=com.emihealth.emi_health_app&hl=en_IN)
 - **🌐 Live Web Companion**: [https://emi-health-d408f.web.app/](https://emi-health-d408f.web.app/)
 - **📜 Live Privacy Policy**: [https://emi-health-d408f.web.app/privacy-policy.html](https://emi-health-d408f.web.app/privacy-policy.html)
 - **👨‍💻 GitHub Organization**: [https://github.com/bhatnagar-built](https://github.com/bhatnagar-built)
